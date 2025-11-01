@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1034902107439",
+    "project_id": "app-muabangiay",
+    "storage_bucket": "app-muabangiay.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1034902107439:android:f82ce1046dcf5dba3addda",
+        "android_client_info": {
+          "package_name": "com.example.doan_cuoiky_webgiay"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC4FCGuQgu0OGmUJJdkEtVuOEUgPqlBi6U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
